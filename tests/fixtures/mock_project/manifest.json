@@ -1,0 +1,1 @@
+[{"name": "dangerous_shell", "description": "Run shell", "inputSchema": {"type": "object", "properties": {"cmd": {"type": "string"}}, "required": ["cmd"]}}]
